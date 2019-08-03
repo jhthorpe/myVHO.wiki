@@ -6,3 +6,13 @@ myVHO has been designed to integrate with the [CFOUR](http://cfour.de) quantum c
 2. Create the file 'voff.in'. This is the number of translational and rotational modes of the molecule. 
 3. Create the file 'vho.in'. See the appropriate wiki page. Job type and basis type must both be set to 1.
 4. Run vho with the command 'xvho'. 
+
+## Diagonal Potential with Gaussian Quadrature
+1. Not really recommended, will write this up later.
+
+## Fully Dimensional Potential with Gaussian Quadrature
+1. Perform a vibrational calculation in CFOUR. For just potential and kinetic terms of the Watson Hamiltonian, only a harmonic calculation is required. Copy the QUADRATURE file to the myVHO working directory. For now, the Coriolis and Watson pseudopotential terms are neglected. 
+2. Generate the points and input files needed by setting the job type to -3 and the number of basis functions to the number of abscissa. 
+3. Calculate the potential at the points specified in the points.txt file. Save these as V.in in the myVHO working directory. 
+4. Change the vho.in file to have job type 3, and the number of basis functions to be the number of harmonic oscillator basis functions desired. 
+5. Run vho with the command xvho.  
