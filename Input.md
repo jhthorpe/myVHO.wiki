@@ -11,8 +11,10 @@ Line 6 : [Available memory in MB]
 The options available are as follows:
 ### Job Type    
  1    : Polynomial potential        
--2    : Generate list of points for gaussian quadrature of diagonal terms    
- 2    : Use pre-calculated points for gaussian quadrature of diagonal terms     
+-2    : Generate points for gaussian quadrature of diagonal terms    
+ 2    : Use pre-calculated points for gaussian quadrature of diagonal terms
+-3    : Generate points for full dimensional gaussian quadrature
+ 3    : Use pre-calculated points for full dimensional gaussian quadrature   
 
 ### Basis Type
 1     : Harmonic Oscillator basis functions
