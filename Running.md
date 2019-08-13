@@ -7,7 +7,7 @@ myVHO has been designed to integrate with the [CFOUR](http://cfour.de) quantum c
 * cubic
 * quartic
 * rota
-* coriolis (not currently coded)
+* coriolis
 2. Create the file 'voff.in'. This is the number of translational and rotational modes of the molecule. 
 3. Create the file 'vho.in'. See the appropriate wiki page. Job type and basis type must both be set to 1.
 4. Run vho with the command 'xvho'. 
